@@ -1,6 +1,6 @@
 {
   "name": "@zevpay/cli",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "ZevPay Checkout CLI — manage payments, test webhooks, and verify transactions from the command line",
   "type": "module",
   "bin": {
