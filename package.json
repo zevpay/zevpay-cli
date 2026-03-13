@@ -1,6 +1,6 @@
 {
   "name": "@zevpay/cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "ZevPay Checkout CLI — manage payments, test webhooks, and verify transactions from the command line",
   "type": "module",
   "bin": {
@@ -11,7 +11,13 @@
     "dev": "tsx src/index.ts",
     "lint": "tsc --noEmit"
   },
-  "keywords": ["zevpay", "checkout", "cli", "payment", "nigeria"],
+  "keywords": [
+    "zevpay",
+    "checkout",
+    "cli",
+    "payment",
+    "nigeria"
+  ],
   "author": "ZevPay <dev@zevpay.ng>",
   "license": "MIT",
   "repository": {
